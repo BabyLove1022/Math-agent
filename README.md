@@ -46,7 +46,7 @@
 - 要求在已知定理、群识别、商群和特征标论证前先完成相应检查。
 - 限制一个会话内研究目标的重复收窄，并要求重新进行问题质量评估。
 
-### 2. 新增 Kaplansky 专用 skills
+### 2. 新增 Kaplansky 专用 skills（详细内容可见moonshine-home/skills/installed下文件）
 
 本地 moonshine-home/skills/installed/ 中新增或安装了以下上游 README 未列出的项目专用 skills：
 
