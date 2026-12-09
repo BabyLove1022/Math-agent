@@ -6,7 +6,7 @@
 
 设 G 是无挠群，F 是域，F[G] 是群代数。Kaplansky 猜想断言，若 a,b 属于 F[G] 且 ab=0，则 a=0 或 b=0。等价地说，无挠群的群代数应当是整环。
 
-项目重点研究有限支撑零因子，通过支撑结构、群的整数特征标、余集分解、交换化和组合约束缩小问题。
+项目重点从有限支撑零因子方向研究，通过支撑结构、群的整数特征标、交换化和组合约束等方法缩小问题。
 
 ## 研究进展
 
@@ -81,19 +81,7 @@
 
 这些文件形成了全局规则、项目规则和研究 agent 指令的分层结构。
 
-### 5. 记忆、验证和研究日志的扩展
-
-本地 Kaplansky 项目使用了比上游基础运行目录更细的研究状态管理：
-
-- research_log.jsonl 保存机器可检索的 typed records。
-- research_log.md 提供人类可读的连续研究记录。
-- memory/by_type/ 按 verified conclusion、failed path、counterexample、research note 和 project result 分类。
-- memory/verification.jsonl 和 reconciler 用于核对验证状态。
-- workspace/problem.md 记录当前问题的正式版本和历史修订。
-- reports/ 用于保存每个研究阶段的整合报告。
-- knowledge/ 保存可复用结论和审计事件。
-
-### 6. 研究可靠性方面的具体增强
+### 5. 研究可靠性方面的具体增强
 
 - 防止把旧的 quality gate 结果错误地沿用到已修改的问题表述。
 - 防止把一次捆绑验证的部分通过误读为全部结论通过。
