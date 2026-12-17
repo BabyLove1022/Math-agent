@@ -10,9 +10,9 @@
 
 ## 研究进展
 
-**公开结果。** [正特征域上的反例](https://arxiv.org/abs/2611.04599)已推翻原猜想的一般形式，但尚不能据此确定零因子的最小支撑大小。[特征零情形仍未解决](https://mathworld.wolfram.com/KaplanskyZero-DivisorConjecture.html)。
+公开结果 : [正特征域上的反例](https://arxiv.org/abs/2611.04599)已推翻原猜想的一般形式，但尚不能据此确定零因子的最小支撑大小。[特征零情形仍未解决](https://mathworld.wolfram.com/KaplanskyZero-DivisorConjecture.html)。
 
-**项目进展。** Moonshine 已排除一项和两项的情形。对于三项支撑，智能体将左因子化为 $a=1+\lambda u+\mu v$，再检查 $b+\lambda ub+\mu vb$ 中的各项能否全部抵消。
+项目进展 : Moonshine 已排除一项和两项的情形。对于三项支撑，智能体将左因子化为 $a=1+\lambda u+\mu v$，再检查 $b+\lambda ub+\mu vb$ 中的各项能否全部抵消。
 
 在具有指数为 3 的交换正规子群的无挠群中，项目已按陪集分组并验证了相关引理。一般三项情形仍待证明，下一步将检查子群非交换时哪些消元步骤仍然成立。
 
