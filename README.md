@@ -1,4 +1,4 @@
-# Moonshine智能体- Kaplansky 零因子猜想研究
+# Moonshine智能体应用- Kaplansky 零因子猜想研究
 
 本项目用 Moonshine 研究群代数中零因子的最小支撑大小，并通过 13 项专项技能、自动调度和验证机制改进智能体的自主研究流程。
 
