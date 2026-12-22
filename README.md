@@ -25,7 +25,7 @@
 - `skills/manager.py` 负责技能匹配与排序，`agent_runtime/prompt_builder.py` 组装系统提示词。
 
 ## 对 Moonshine 的改进
-（这些措施是基于具体的kaplansky猜想进行的agent改进，以及对moonshine使用过程中出现的问题的优化。）
+这些措施都是基于具体的kaplansky猜想进行的agent改进，以及对moonshine使用过程中出现的问题的优化。
 ### 1. 新增项目级规则系统
 
 在 `moonshine-home/projects/kaplansky/rules.md` 中，将研究过程中暴露的问题整理成可重复使用的检查规则。
