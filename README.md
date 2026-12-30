@@ -2,7 +2,8 @@
 
 本项目用 Moonshine智能体 研究群代数中零因子的最小支撑大小，并在智能体中新增了 13 项专项技能，从自动调度和验证机制方面改进了智能体的自主研究流程。
 
-#### 注：1. 期末汇报的ppt已上传至上述仓库中的“Kaplansky项目期末汇报.pptx”文件，新添加的skills文件都在此路径“moonshine-home/skills/installed”的文件夹中。2. 上述仓库内容主要展示了moonshine智能体的研究历程，以及目前已经有的研究结论。 
+#### 注：1. 期末汇报的ppt已上传至上述仓库中的“Kaplansky项目期末汇报.pptx”文件，新添加的skills文件都在此路径“moonshine-home/skills/installed”的文件夹中。  
+2. 上述仓库内容主要展示了moonshine智能体的研究历程，以及目前已经有的研究结论。 
 
 ## 项目内容
 
